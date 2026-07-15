@@ -1,0 +1,2 @@
+pip install fastapi uvicorn python-dotenv sqlalchemy asyncpg pydantic webdriver-manager selenium requests
+# You also need a PostgreSQL instance running and accessible for Neon DB emulation/connection string setup.
